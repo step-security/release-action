@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "ncipollo/release-action",
+    "synced_tag": "v1.21.0",
+    "synced_commit": "339a81892b84b4eeb0f6e744e4574d79d0d9b8dd",
+    "archived": false
+  }
+}
